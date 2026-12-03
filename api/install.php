@@ -54,6 +54,8 @@ try {
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex">
     <title>ติดตั้ง <?= h(APP_NAME) ?></title>
+    <link rel="icon" href="assets/img/favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&display=swap" rel="stylesheet">
@@ -61,6 +63,7 @@ try {
 </head>
 <body class="bg-slate-100 min-h-screen flex items-center justify-center p-4">
 <div class="bg-white rounded-2xl shadow-lg p-8 w-full max-w-lg">
+    <img src="assets/img/logo.png" alt="<?= h(APP_NAME) ?>" class="w-44 mx-auto mb-3">
     <h1 class="text-2xl font-semibold text-slate-800">ติดตั้ง <?= h(APP_NAME) ?></h1>
     <p class="text-slate-500 mb-6"><?= h(APP_SUBTITLE) ?> · Neon PostgreSQL</p>
     <ul class="space-y-2 mb-6">
@@ -77,7 +80,7 @@ try {
 <?php if ($error): ?>
 Swal.fire({icon:'error', title:'ติดตั้งไม่สำเร็จ', html: <?= json_encode('ตรวจสอบค่า DATABASE_URL ของ Neon ใน Environment Variables<br><small>' . h($error) . '</small>', JSON_UNESCAPED_UNICODE) ?>});
 <?php elseif (!$locked): ?>
-Swal.fire({icon:'success', title:'ติดตั้งเรียบร้อย', html:'บัญชีเริ่มต้น <b>admin</b> / <b>admin1234</b><br><small>กรุณาเข้าสู่ระบบแล้วเปลี่ยนรหัสผ่านทันที</small>'});
+Swal.fire({imageUrl:'assets/img/logo-mark.png', imageWidth:110, imageAlt:'UDTC-Portal', title:'ติดตั้งเรียบร้อย', html:'บัญชีเริ่มต้น <b>admin</b> / <b>admin1234</b><br><small>กรุณาเข้าสู่ระบบแล้วเปลี่ยนรหัสผ่านทันที</small>'});
 <?php endif; ?>
 </script>
 </body>
