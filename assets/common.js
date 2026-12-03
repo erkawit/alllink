@@ -106,6 +106,7 @@
         async login() {
             const r = await SwalX.fire({
                 title: 'เข้าสู่ระบบ',
+                imageUrl: 'assets/img/logo.png', imageWidth: 150, imageAlt: 'UDTC-Portal',
                 html: `
                     <div class="text-center text-slate-500 text-sm mb-4">สำหรับผู้ดูแลระบบและเจ้าหน้าที่</div>
                     <div class="f-group"><label class="f-label">ชื่อผู้ใช้</label>

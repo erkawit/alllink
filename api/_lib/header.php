@@ -14,6 +14,11 @@ $boot = [
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= h(($pageTitle ?? '') ? $pageTitle . ' · ' . APP_NAME : APP_NAME . ' · ' . APP_SUBTITLE) ?></title>
+    <meta name="theme-color" content="#1e1b4b">
+    <link rel="icon" href="assets/img/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+    <link rel="manifest" href="manifest.webmanifest">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
@@ -37,8 +42,8 @@ $boot = [
 <header class="bg-gradient-to-r from-brand-900 via-brand-700 to-indigo-600 text-white shadow-lg">
     <div class="max-w-7xl mx-auto px-4 py-4 flex flex-wrap items-center gap-4">
         <a href="index.php" class="flex items-center gap-3 mr-auto">
-            <div class="w-12 h-12 rounded-xl bg-white/15 ring-1 ring-white/30 flex items-center justify-center text-xl">
-                <i class="fa-solid fa-layer-group"></i>
+            <div class="w-12 h-12 sm:w-14 sm:h-14 shrink-0 rounded-2xl bg-white shadow-md ring-2 ring-amber-300/70 flex items-center justify-center overflow-hidden p-0.5">
+                <img src="assets/img/logo-mark.png" alt="<?= h(APP_NAME) ?>" class="w-full h-full object-contain">
             </div>
             <div>
                 <div class="text-xl font-bold tracking-wide leading-tight"><?= h(APP_NAME) ?></div>
